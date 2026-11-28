@@ -1,0 +1,11 @@
+# Mínimo necesario. Las versiones fijas del curso están en requirements_curso.txt
+gradio>=6.0
+openai>=1.40
+langchain-core
+langchain-openai
+langchain-chroma
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+chromadb
