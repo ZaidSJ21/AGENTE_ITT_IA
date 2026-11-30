@@ -14,7 +14,7 @@
 Licenciaturas: Administración; Arquitectura.
 Ingenierías (entre otras): Bioquímica; Civil; Eléctrica; en Gestión Empresarial; Industrial; Mecatrónica; Química; en Sistemas Computacionales (también existe en modalidad en línea).
 Posgrados: Maestría en Ciencias en Alimentos; Maestría en Tecnologías de la Información; Doctorado en Ciencias en Alimentos.
-Duración de las carreras presenciales: 8 semestres (licenciaturas e ingenierías), según fuentes públicas.
+¿Cuánto tiempo toma una carrera en el ITT? ¿Cuántos semestres dura una carrera (ingeniería o licenciatura)? Las carreras presenciales (licenciaturas e ingenierías, incluida Ingeniería en Sistemas Computacionales) duran 8 semestres, es decir, 4 años, según fuentes públicas. Para confirmar la duración exacta de una carrera, consultar su retícula con la coordinación de carrera o en tepic.tecnm.mx.
 Nota: la lista completa y vigente de carreras debe confirmarse en tepic.tecnm.mx. Hay carreras que pueden no estar listadas aquí.
 
 ## 3. Admisión (aspirantes de nuevo ingreso)
