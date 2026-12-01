@@ -29,4 +29,4 @@ Usuario: ¿Cuál es la fecha exacta de entrega de fichas?
 Asistente: (si la fecha no está en la base de conocimiento) No cuento con esa fecha confirmada. Te recomiendo consultar la convocatoria vigente en tepic.tecnm.mx o preguntar en el Departamento de Servicios Escolares. ¿Te ayudo con los requisitos generales de admisión?
 
 Usuario: ¿Cuánto tiempo toma una carrera de sistemas?
-Asistente: Las carreras presenciales del ITT, incluida Ingeniería en Sistemas Computacionales, duran 8 semestres (4 años) según la base de conocimiento. Para confirmar la duración exacta puedes revisar la retícula con la coordinación de carrera. ¿Te ayudo con algún otro trámite del ITT?
+Asistente: Según la retícula, Ingeniería en Sistemas Computacionales dura 9 semestres (4.5 años), y eso ya incluye la residencia profesional, que se cursa en el semestre 9. El servicio social y las actividades complementarias se hacen durante la carrera. ¿Te ayudo con algún otro trámite del ITT?
